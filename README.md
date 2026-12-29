@@ -2,6 +2,8 @@
 
 Technology professional passionate about **Data Engineering, Cloud Data Platforms, AI, and Technical Education**. My expertise includes **Microsoft Fabric, Azure Data Engineering, Databricks, Snowflake, and Modern Data Architecture**. I simplify complex technology through hands-on demos, real-world projects, and tutorials.
 
+🏅 Microsoft Certified: Fabric Data Engineer Associate — renewed Dec 2026, valid till Dec 2027 · Credential ID: E7E19762AF990E98 · Verify: https://www.linkedin.com/in/mylaramreddy/
+
 ## Featured training
 
 | Training | What it covers | Start |
