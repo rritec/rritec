@@ -21,5 +21,6 @@ Technology professional passionate about **Data Engineering, Cloud Data Platform
 - **Free Saturday workshop:** [register free](https://forms.gle/TK6xKtEGJqa4q6bz8)
 - **YouTube:** [@RRITEC](https://www.youtube.com/@RRITEC)
 - **LinkedIn (RamReddy Myla):** https://www.linkedin.com/in/mylaramreddy
+- **Microsoft Fabric Community:** https://community.fabric.microsoft.com/users/dwramreddy/1298871
 - **LinkedIn (RR ITEC):** https://www.linkedin.com/in/rritec
 - **Email:** [hello@datahexa.com](mailto:hello@datahexa.com)
